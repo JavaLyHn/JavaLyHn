@@ -51,7 +51,9 @@
 ## 📫 Connect
 
 <!-- TODO: 填上你的联系方式,删掉不需要的 -->
-- 📧 Email: `javalyhn@163.com`
+- 📧 Email①: `javalyhn@163.com`
+- 📧 Email②: `lyhnccoder@gmail.com`
+
 
 
 <div align="center">
