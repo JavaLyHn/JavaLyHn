@@ -22,12 +22,77 @@ I design **distributed services** for predictable latency under load. Backpressu
 ### <img src="./assets/projects.svg" width="24" height="24" align="top" alt=""> &nbsp;Selected Projects
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/projects-compact-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/projects-compact-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
-    <img src="./assets/projects-light.svg" alt="MemOS, wraith, eval-platform, raguide, cairn-tabs, musical-groove, DanmakuFlow, DeepDimension, StreamlineDB, IntelligentFlow, dsh-tip, dsh-testrelay, sage-research, Hyeto">
-  </picture>
+  <a
+    href="https://github.com/JavaLyHn/MemOS"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/MemOS-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/MemOS-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/MemOS-dark.svg"><img
+      src="./assets/projects/MemOS-light.svg" alt="MemOS" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/wraith"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/wraith-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/wraith-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/wraith-dark.svg"><img
+      src="./assets/projects/wraith-light.svg" alt="wraith" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/eval-platform"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/eval-platform-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/eval-platform-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/eval-platform-dark.svg"><img
+      src="./assets/projects/eval-platform-light.svg" alt="eval-platform" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/raguide"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/raguide-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/raguide-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/raguide-dark.svg"><img
+      src="./assets/projects/raguide-light.svg" alt="raguide" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/cairn-tabs"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/cairn-tabs-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/cairn-tabs-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/cairn-tabs-dark.svg"><img
+      src="./assets/projects/cairn-tabs-light.svg" alt="cairn-tabs" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/musical-groove"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/musical-groove-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/musical-groove-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/musical-groove-dark.svg"><img
+      src="./assets/projects/musical-groove-light.svg" alt="musical-groove" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/DanmakuFlow"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/DanmakuFlow-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/DanmakuFlow-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/DanmakuFlow-dark.svg"><img
+      src="./assets/projects/DanmakuFlow-light.svg" alt="DanmakuFlow" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/DeepDimension"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/DeepDimension-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/DeepDimension-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/DeepDimension-dark.svg"><img
+      src="./assets/projects/DeepDimension-light.svg" alt="DeepDimension" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/StreamlineDB"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/StreamlineDB-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/StreamlineDB-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/StreamlineDB-dark.svg"><img
+      src="./assets/projects/StreamlineDB-light.svg" alt="StreamlineDB" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/IntelligentFlow"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/IntelligentFlow-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/IntelligentFlow-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/IntelligentFlow-dark.svg"><img
+      src="./assets/projects/IntelligentFlow-light.svg" alt="IntelligentFlow" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/dsh-tip"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/dsh-tip-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/dsh-tip-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/dsh-tip-dark.svg"><img
+      src="./assets/projects/dsh-tip-light.svg" alt="dsh-tip" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/dsh-testrelay"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/dsh-testrelay-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/dsh-testrelay-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/dsh-testrelay-dark.svg"><img
+      src="./assets/projects/dsh-testrelay-light.svg" alt="dsh-testrelay" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/sage-research"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/sage-research-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/sage-research-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/sage-research-dark.svg"><img
+      src="./assets/projects/sage-research-light.svg" alt="sage-research" width="14%" align="top"></picture></a><a
+    href="https://github.com/JavaLyHn/Hyeto"><picture><source
+      media="(max-width: 767px) and (prefers-color-scheme: dark)" width="49%" srcset="./assets/projects/Hyeto-compact-dark.svg"><source
+      media="(max-width: 767px)" width="49%" srcset="./assets/projects/Hyeto-compact-light.svg"><source
+      media="(prefers-color-scheme: dark)" width="14%" srcset="./assets/projects/Hyeto-dark.svg"><img
+      src="./assets/projects/Hyeto-light.svg" alt="Hyeto" width="14%" align="top"></picture></a>
 </p>
 
 ### <img src="./assets/activity.svg" width="24" height="24" align="top" alt=""> &nbsp;GitHub Activity
