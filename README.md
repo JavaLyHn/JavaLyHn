@@ -1,63 +1,31 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=JavaLyHn&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=AI%20Agents%20%E2%80%A2%20LLM%20Systems%20%E2%80%A2%20Backend&descAlignY=58&descSize=18" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=800&color=06B6D4&center=true&vCenter=true&width=650&lines=AI+Agent+%26+LLM+Systems+Engineer;Backend+Developer+%C2%B7+Java+%2F+Python+%2F+Go;Turning+LLMs+into+real%2C+working+systems;Based+in+Beijing%2C+China)](https://github.com/JavaLyHn)
-
-<img src="https://komarev.com/ghpvc/?username=JavaLyHn&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS" alt="profile views" />
-
-</div>
-
----
-
-## 👋 About Me
-
-<!-- TODO: 按需修改下面的介绍文案 -->
-- 🔭 I'm currently building **enterprise-grade AI Agent & RAG systems**
-- 🤖 Focused on **multi-agent orchestration**, **LLM tooling**, and **backend infrastructure**
-- 📍 Based in **Beijing, China**
-- 🎯 Motto: *To be best*
-
-
----
-
-## 🤖 AI Token Usage · [Tokscale](https://tokscale.ai/u/JavaLyHn)
-
-<div align="center">
-
-<a href="https://tokscale.ai/u/JavaLyHn">
-  <img src="https://tokscale.ai/api/embed/JavaLyHn/svg?view=3d&tokens=compact&cost=compact" alt="Tokscale Stats" />
-</a>
-
-</div>
-
----
-
-## 🕹️ Arcade Contribution Graph
-
-<div align="center">
-
-<!-- galaga -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg">
-  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/beijing-still.webp">
+  <img width="100%" src="./assets/beijing-night.webp" alt="0x.LLyHn · Clawd typing on a rooftop above Beijing at dusk">
 </picture>
 
-</div>
+### <img src="./assets/agents.svg" width="24" height="24" align="middle" alt=""> &nbsp;AI Agents
 
----
+I build **multi-agent systems** that break down goals, share context, and coordinate tool calls. When a run fails, I replay its trace and turn the failing step into a regression test.
 
-## 📫 Connect
+### <img src="./assets/full-stack.svg" width="24" height="24" align="middle" alt=""> &nbsp;Full-Stack AI
 
-<!-- TODO: 填上你的联系方式,删掉不需要的 -->
-- 📧 Email①: `javalyhn@163.com`
-- 📧 Email②: `lyhnccoder@gmail.com`
+I connect retrieval and model inference to **streaming interfaces** where people can check sources as answers arrive, steer a running agent, and approve its next action.
 
+### <img src="./assets/backend.svg" width="24" height="24" align="middle" alt=""> &nbsp;Backend Engineering
 
+I design **distributed services** for predictable latency under load. Backpressure keeps queues bounded, idempotency makes retries safe, and tracing reveals where requests stall.
 
-<div align="center">
+### <img src="./assets/stack.svg" width="24" height="24" align="middle" alt=""> &nbsp;Languages & Tools
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=120&section=footer" width="100%" />
+<img src="./assets/languages.svg" width="316" align="middle" alt="Python, Java, TypeScript, Go, JavaScript, Swift" title="Python, Java, TypeScript, Go, JavaScript, Swift"> <img src="./assets/tools.svg" width="316" align="middle" alt="FastAPI, Spring, React, PostgreSQL, Redis, Docker" title="FastAPI, Spring, React, PostgreSQL, Redis, Docker">
 
-</div>
+### <img src="./assets/activity.svg" width="24" height="24" align="middle" alt=""> &nbsp;GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg" alt="My GitHub contributions as an arcade animation">
+</picture>
+
+### <img src="./assets/contact.svg" width="24" height="24" align="middle" alt=""> &nbsp;Contact
+
+Have an idea or need help building something? Reach me at `javalyhn@163.com`.
