@@ -19,6 +19,17 @@ I design **distributed services** for predictable latency under load. Backpressu
 
 <img src="./assets/languages.svg" width="316" align="middle" alt="Python, Java, TypeScript, Go, JavaScript, Swift" title="Python, Java, TypeScript, Go, JavaScript, Swift"> <img src="./assets/tools.svg" width="316" align="middle" alt="FastAPI, Spring, React, PostgreSQL, Redis, Docker" title="FastAPI, Spring, React, PostgreSQL, Redis, Docker">
 
+### <img src="./assets/projects.svg" width="24" height="24" align="top" alt=""> &nbsp;Selected Projects
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/projects-compact-dark.svg">
+    <source media="(max-width: 767px)" srcset="./assets/projects-compact-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+    <img src="./assets/projects-light.svg" alt="MemOS, wraith, eval-platform, raguide, cairn-tabs, musical-groove, DanmakuFlow, DeepDimension, StreamlineDB, IntelligentFlow, dsh-tip, dsh-testrelay, sage-research, Hyeto">
+  </picture>
+</p>
+
 ### <img src="./assets/activity.svg" width="24" height="24" align="top" alt=""> &nbsp;GitHub Activity
 
 <picture>
