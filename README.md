@@ -3,6 +3,8 @@
   <img width="100%" src="./assets/beijing-night.webp" alt="0x.LLyHn · Clawd typing on a rooftop above Beijing at dusk">
 </picture>
 
+<p align="center"><em>Make it work. Write the test that proves it.</em></p>
+
 ### <img src="./assets/agents.svg" width="24" height="24" align="top" alt=""> &nbsp;AI Agents
 
 I build **multi-agent systems** that break down goals, share context, and coordinate tool calls. When a run fails, I replay its trace and turn the failing step into a regression test.
