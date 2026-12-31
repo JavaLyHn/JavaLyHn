@@ -3,7 +3,14 @@
   <img width="100%" src="./assets/beijing-night.webp" alt="0x.LLyHn · Clawd typing on a rooftop above Beijing at dusk">
 </picture>
 
-<p align="center"><em>Make it work. Write the test that proves it.</em></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/motto-mobile-dark.svg">
+    <source media="(max-width: 540px)" srcset="./assets/motto-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motto-dark.svg">
+    <img width="100%" src="./assets/motto-light.svg" alt="Make it work. Write the test that proves it.">
+  </picture>
+</p>
 
 ### <img src="./assets/agents.svg" width="24" height="24" align="top" alt=""> &nbsp;AI Agents
 
