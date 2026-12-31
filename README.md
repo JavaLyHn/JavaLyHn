@@ -99,7 +99,10 @@ I design **distributed services** for predictable latency under load. Backpressu
 
 <p align="center">
   <a href="https://tokscale.ai/u/JavaLyHn">
-    <img width="100%" src="https://tokscale.ai/api/embed/JavaLyHn/svg?view=3d&amp;tokens=compact&amp;cost=compact" alt="Tokscale 3D chart of AI token usage, cost, rank and active days">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/JavaLyHn/svg?template=graph&amp;color=teal&amp;tokens=compact&amp;cost=compact">
+      <img width="100%" src="https://tokscale.ai/api/embed/JavaLyHn/svg?template=graph&amp;color=teal&amp;tokens=compact&amp;cost=compact&amp;theme=light" alt="Tokscale daily AI token usage heatmap with total tokens, estimated cost, rank and active days">
+    </picture>
   </a>
 </p>
 
