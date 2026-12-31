@@ -19,23 +19,11 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-
-      - name: Test activity calendar
-        run: python3 -B .github/scripts/test_activity.py
-
       - name: generate contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman,galaga'
-
-      - name: Render high-contrast contribution calendars
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 -B .github/scripts/activity.py "$GITHUB_REPOSITORY_OWNER"
 
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

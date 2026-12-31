@@ -109,21 +109,9 @@ I design **distributed services** for predictable latency under load. Backpressu
 ### <img src="./assets/activity.svg" width="24" height="24" align="top" alt=""> &nbsp;GitHub Activity
 
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/activity-compact-dark.svg">
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/activity-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/activity-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/activity-light.svg" alt="Daily contributions over the last 365 days, including backfilled commits. Custom scale of 0, 1, 2, 3–4 and 5+ contributions.">
-</picture>
-
-<details>
-<summary>View the arcade animation</summary>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg" alt="My GitHub contributions as an arcade animation">
 </picture>
-
-</details>
 
 ### <img src="./assets/contact.svg" width="24" height="24" align="top" alt=""> &nbsp;Contact
 
