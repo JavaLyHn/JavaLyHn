@@ -95,6 +95,14 @@ I design **distributed services** for predictable latency under load. Backpressu
       src="./assets/projects/Hyeto-light.svg" alt="Hyeto" width="14%" align="top"></picture></a>
 </p>
 
+### <img src="./assets/tokscale.svg" width="24" height="24" align="top" alt=""> &nbsp;AI Token Usage · [Tokscale](https://tokscale.ai/u/JavaLyHn)
+
+<p align="center">
+  <a href="https://tokscale.ai/u/JavaLyHn">
+    <img width="100%" src="https://tokscale.ai/api/embed/JavaLyHn/svg?view=3d&amp;tokens=compact&amp;cost=compact" alt="Tokscale 3D chart of AI token usage, cost, rank and active days">
+  </a>
+</p>
+
 ### <img src="./assets/activity.svg" width="24" height="24" align="top" alt=""> &nbsp;GitHub Activity
 
 <picture>
