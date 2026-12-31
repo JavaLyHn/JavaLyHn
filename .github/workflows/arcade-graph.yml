@@ -19,11 +19,24 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check arcade palette and cell timing
+        run: python3 -B .github/scripts/test_tint_arcade.py
+
       - name: generate contribution graph SVGs
-        uses: abozanona/pacman-contribution-graph@main
+        # The color pass depends on this renderer's 53-week grid layout.
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman,galaga'
+
+      - name: Apply the daily palette to the flight animations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/tint_arcade.py "$GITHUB_REPOSITORY_OWNER"
 
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

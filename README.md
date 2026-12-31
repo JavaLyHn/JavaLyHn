@@ -109,8 +109,8 @@ I design **distributed services** for predictable latency under load. Backpressu
 ### <img src="./assets/activity.svg" width="24" height="24" align="top" alt=""> &nbsp;GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg" alt="My GitHub contributions as an arcade animation">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph-dark.svg?v=green-1">
+  <img width="100%" src="https://raw.githubusercontent.com/JavaLyHn/JavaLyHn/output/galaga-contribution-graph.svg?v=green-1" alt="My GitHub contributions as an arcade animation with a custom green scale">
 </picture>
 
 ### <img src="./assets/contact.svg" width="24" height="24" align="top" alt=""> &nbsp;Contact
